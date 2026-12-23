@@ -15,7 +15,7 @@
 
 ## Currently
 
-- **IntelliCredit** — scaling the 7-agent LangGraph credit pipeline through a third bank's underwriting workflow.
+- **PaySentinel and OS-Devin** — measuring multi-agent systems against controls, not just building them.
 - **ISGEC × ADV** — wrapping the semester-long industry engagement with [ISGEC Heavy Engineering Limited](https://www.isgec.com); CAD validation POCs across sugar, boiler, and crane divisions.
 - Open to full-time roles starting 2026 (backend / distributed systems / applied AI).
 
@@ -23,13 +23,14 @@
 
 |   | Project | What it is |
 |---|---|---|
-| 🏗️ | **[ADV — CAD Drawing Validation](https://github.com/JustRK-07/ADV)** | 78 pytests / 91% coverage · 8-rule geometric engine + async LLM pass · Phase 1 in ~1.8s on 17.8K-entity real General Arrangement drawings · industry engagement with ISGEC Heavy Engineering |
-| 🏦 | **[IntelliCredit](https://github.com/JustRK-07/IntelliCredit-Multi-Agent-Credit-Appraisal-via-Account-Aggregator-GSTR-Reconciliation-Counterfactual)** | 7-agent LangGraph pipeline · 3–6 weeks → ~4 minutes · AA + GSTR-2A/3B reconciliation · counterfactual reasoning · RBI-aligned memo |
-| 🔬 | **[OS-Devin Eval Harness](https://github.com/JustRK-07/os-devin-multi-agent-system)** | 4-agent LangGraph system · 18 tasks × 4 configs × 3 LLM backends · tree-sitter-validated evaluation harness |
-| 📈 | **[Foretell Vista](https://github.com/JustRK-07/Multi-Stakeholder-Demand-Forecasting-and-Inventory-Optimization-with-Causal-Inference-GNNs)** | PyTorch STGNN · FedAvg across retail silos · 14.2% → 11.1% MAPE · SHAP + DoWhy causal inference |
+| 🏗️ | **[ADV — CAD Drawing Validation](https://github.com/JustRK-07/ADV)** | 8-rule geometric engine that checks CAD drawings against each other, with an optional LLM pass · 49 tests · built during an industry engagement with ISGEC Heavy Engineering |
+| 🏦 | **[IntelliCredit](https://github.com/JustRK-07/IntelliCredit-Multi-Agent-Credit-Appraisal-via-Account-Aggregator-GSTR-Reconciliation-Counterfactual)** | Seven-agent LangGraph pipeline · GSTR-2A/3B reconciliation · circular-payment detection · counterfactuals verified by re-running the pipeline · every figure traced to its input |
+| 🔬 | **[OS-Devin Eval Harness](https://github.com/JustRK-07/os-devin-multi-agent-system)** | Six-agent coding system and a benchmark for it: 18 tasks × 5 configurations, held-out tests in a Docker sandbox, 450 control runs all scored correctly |
+| 📈 | **[Foretell Vista](https://github.com/JustRK-07/Multi-Stakeholder-Demand-Forecasting-and-Inventory-Optimization-with-Causal-Inference-GNNs)** | Retail demand forecasting on 73,100 rows · gradient boosting, product-similarity graph and SHAP explanations · FastAPI and React |
+| 🎯 | **[PaySentinel](https://github.com/JustRK-07/paysentinel)** | Fraud red-team lab: one agent evolves attacks, the detector retrains on what got through · cuts an adaptive attacker's gain from 0.78 to 0.57 on simulated data, against 0.75 for a control with equal data |
 | 🚆 | **[Rail Yard Slot & Conflict Manager](https://github.com/JustRK-07/Rail-Yard-Slot-and-Conflict-Manager)** | Java 21 / Spring Boot 4.0 / Angular 21 / PostgreSQL 17 · partial GiST-exclusion constraint for conflict-free reservations · 3-job GitHub Actions CI |
 | 🛡️ | **[AfterMath — SRE Agent](https://github.com/JustRK-07/solver-squad-AfterMath)** | DARC loop with Hindsight memory · refuses fixes that have backfired · decays weak fixes · Bank of India CyberShield 2026 entry |
-| 📜 | **[SAR-AI — AML Compliance](https://github.com/JustRK-07/SAR-AI-Multi-Agent-Compliance-Automation-with-Sentence-Level-Audit-Provenance)** | 5-agent SAR narrative generator · sentence-level audit provenance · Constitutional AI · React Flow transaction graph |
+| 📜 | **[SAR-AI — AML Compliance](https://github.com/JustRK-07/SAR-AI-Multi-Agent-Compliance-Automation-with-Sentence-Level-Audit-Provenance)** | Five-agent SAR narrative generator · sentence-level audit trail · React Flow transaction graph |
 
 ## Stack
 
