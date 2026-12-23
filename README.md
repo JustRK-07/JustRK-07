@@ -2,7 +2,7 @@
   <a href="https://www.rushabhkalme.me">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
-      <img src="assets/banner-light.png" alt="I'm Rushabh. I build backends, AI agents and the occasional robot. Computer science student at VIT Pune, India." width="100%" />
+      <img src="assets/banner-light.png" alt="I'm Rushabh. I build software that talks, reasons and sometimes drives. Backend systems, AI/ML and robotics. Computer science student at VIT Pune." width="100%" />
     </picture>
   </a>
 </p>
@@ -16,7 +16,7 @@
   <a href="mailto:rushabkalme@gmail.com"><b>Email</b></a>
 </p>
 
-I've shipped a WebRTC SDK and a voice-agent platform during two internships at [Genexa Solutions](https://genexasolutions.in/), and I work on industry projects with ISGEC Heavy Engineering and Bekaert. **I'm open to software engineering internships for 2027.**
+I work on backend systems and AI/ML. I've shipped a WebRTC SDK and a voice-agent platform during two internships at [Genexa Solutions](https://genexasolutions.in/), and I work on industry projects with ISGEC Heavy Engineering and Bekaert. **I'm open to software engineering internships for 2027.**
 
 | Cummins Scholar | 1 patent granted | 1 IEEE paper | 1st place | Codeforces Expert |
 |:---:|:---:|:---:|:---:|:---:|
