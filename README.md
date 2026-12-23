@@ -16,7 +16,7 @@
   <a href="mailto:rushabkalme@gmail.com"><b>Email</b></a>
 </p>
 
-I work on backend systems and AI/ML. I've shipped a WebRTC SDK and a voice-agent platform during two internships at [Genexa Solutions](https://genexasolutions.in/), and I work on industry projects with ISGEC Heavy Engineering and Bekaert. **I'm open to software engineering internships for 2027.**
+I work on backend systems and AI/ML. I've shipped a WebRTC SDK and a voice-agent platform during two internships at [Genexa Solutions](https://genexasolutions.in/), and I work on industry projects with [ISGEC Heavy Engineering](https://www.isgec.com/) and [Bekaert](https://www.bekaert.com/). **I'm open to software engineering internships for 2027.**
 
 | Cummins Scholar | 1 patent granted | 1 IEEE paper | 1st place | Codeforces Expert |
 |:---:|:---:|:---:|:---:|:---:|
@@ -29,14 +29,14 @@ I work on backend systems and AI/ML. I've shipped a WebRTC SDK and a voice-agent
     <td width="50%" valign="top">
       <a href="https://github.com/JustRK-07/bekaert-agv-industry"><img src="assets/bekaert-agv.png" alt="AGV dashboard with wheel speeds, motor power and encoder counts" width="100%" /></a>
       <h3>Bekaert AGV</h3>
-      <p>A 90 kg rover that follows a tape line, built by a student team with Bekaert. I worked on its core design, wheel-speed control and operator dashboard.</p>
+      <p>A 90 kg rover that follows a tape line, built by a student team with <a href="https://www.bekaert.com/">Bekaert</a>. I worked on its core design, wheel-speed control and operator dashboard.</p>
       <p><sub>Python · STM32 · Jetson · OpenCV</sub></p>
       <p><a href="https://github.com/JustRK-07/bekaert-agv-industry">Code</a> · <a href="https://www.rushabhkalme.me/projects/10-bekaert-agv/">Case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/JustRK-07/overlap-"><img src="assets/drawing-overlay.png" alt="Structural and mechanical sample drawings lined up on one grid, with a mismatch marked" width="100%" /></a>
       <h3>ISGEC Drawing Overlay</h3>
-      <p>Lines up structural and mechanical CAD drawings by their grid and reports mismatches in millimetres. An industry-guided project with ISGEC.</p>
+      <p>Lines up structural and mechanical CAD drawings by their grid and reports mismatches in millimetres. An industry-guided project with <a href="https://www.isgec.com/">ISGEC</a>.</p>
       <p><sub>Python · FastAPI · ezdxf</sub></p>
       <p><a href="https://github.com/JustRK-07/overlap-">Code</a></p>
     </td>
