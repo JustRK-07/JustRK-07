@@ -79,7 +79,7 @@ I work on backend systems and AI/ML. I've shipped a WebRTC SDK and a voice-agent
 
 - **[PaySentinel](https://github.com/JustRK-07/paysentinel)**: a fraud red-team lab where one agent evolves attacks and the detector retrains on what got through. All data is simulated.
 - **[Innovelty AI](https://github.com/JustRK-07/InNovelty-AI)**: scores how new an invention is against patents and papers. [Published at IEEE I2ITCON 2026](https://ieeexplore.ieee.org/document/11747923).
-- **[AfterMath](https://github.com/JustRK-07/solver-squad-AfterMath)**: an on-call agent that remembers which fixes worked, and warns against those that backfired.
+- **[AfterMath](https://github.com/JustRK-07/solver-squad-AfterMath)**: seven agents suggest incident fixes from recorded outcomes, and one vetoes fixes that stopped working. In simulation it needs 31% fewer attempts than working without memory.
 - **[SAR-AI](https://github.com/JustRK-07/SAR-AI-Multi-Agent-Compliance-Automation-with-Sentence-Level-Audit-Provenance)**: anti-money-laundering reports with evidence behind every sentence.
 
 ## What I work with
