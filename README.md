@@ -16,14 +16,14 @@
 ## Currently
 
 - **PaySentinel and OS-Devin** — measuring multi-agent systems against controls, not just building them.
-- **ISGEC × ADV** — wrapping the semester-long industry engagement with [ISGEC Heavy Engineering Limited](https://www.isgec.com); CAD validation POCs across sugar, boiler, and crane divisions.
+- **ISGEC Drawing Overlay** — wrapping the semester-long industry engagement with [ISGEC Heavy Engineering Limited](https://www.isgec.com); CAD validation POCs across sugar, boiler, and crane divisions.
 - Open to full-time roles starting 2026 (backend / distributed systems / applied AI).
 
 ## Selected work
 
 |   | Project | What it is |
 |---|---|---|
-| 🏗️ | **[ADV — CAD Drawing Validation](https://github.com/JustRK-07/ADV)** | 8-rule geometric engine that checks CAD drawings against each other, with an optional LLM pass · 49 tests · built during an industry engagement with ISGEC Heavy Engineering |
+| 🏗️ | **[ISGEC Drawing Overlay](https://github.com/JustRK-07/overlap-)** | Lines up structural and mechanical CAD drawings by their grid and reports mismatches in millimetres · Python, FastAPI, ezdxf · industry-guided academic project with ISGEC Heavy Engineering |
 | 🏦 | **[IntelliCredit](https://github.com/JustRK-07/IntelliCredit-Multi-Agent-Credit-Appraisal-via-Account-Aggregator-GSTR-Reconciliation-Counterfactual)** | Seven-agent LangGraph pipeline · GSTR-2A/3B reconciliation · circular-payment detection · counterfactuals verified by re-running the pipeline · every figure traced to its input |
 | 🔬 | **[OS-Devin Eval Harness](https://github.com/JustRK-07/os-devin-multi-agent-system)** | Six-agent coding system and a benchmark for it: 18 tasks × 5 configurations, held-out tests in a Docker sandbox, 450 control runs all scored correctly |
 | 📈 | **[Foretell Vista](https://github.com/JustRK-07/Multi-Stakeholder-Demand-Forecasting-and-Inventory-Optimization-with-Causal-Inference-GNNs)** | Demand forecasting on 5.4M real Walmart sales records · PyTorch and LightGBM · 12 replenishment agents · federated training |
