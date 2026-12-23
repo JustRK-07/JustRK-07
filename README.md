@@ -1,48 +1,92 @@
 <p align="center">
-  <a href="https://rushabh-kalme.vercel.app"><img src="https://raw.githubusercontent.com/JustRK-07/portfolio/main/public/og-image.svg" alt="Rushabh Kalme — Personal Portfolio" width="360" /></a>
+  <a href="https://www.rushabhkalme.me">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+      <img src="assets/banner-light.png" alt="I'm Rushabh. I build backends, AI agents and the occasional robot. Computer science student at VIT Pune, India." width="100%" />
+    </picture>
+  </a>
 </p>
-
-<h3 align="center">Backend & distributed-systems engineer · Pune, India<br>Cummins Inc. Merit Scholar '25</h3>
 
 <p align="center">
-  <a href="https://rushabh-kalme.vercel.app"><img src="https://img.shields.io/badge/portfolio-rushabh--kalme.vercel.app-E55934?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="mailto:rushabkalme@gmail.com"><img src="https://img.shields.io/badge/rushabkalme%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/rushabh-kalme"><img src="https://img.shields.io/badge/LinkedIn-JustRK--07-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://codeforces.com/profile/JustRK-07"><img src="https://img.shields.io/badge/Codeforces-Expert%201619-1F8AC2?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://www.rushabhkalme.me"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.rushabhkalme.me/resume/"><b>Resume</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/rushabh-kalme"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/JustRK-07"><b>Codeforces</b></a> &nbsp;·&nbsp;
+  <a href="https://ieeexplore.ieee.org/author/238879155409894"><b>IEEE</b></a> &nbsp;·&nbsp;
+  <a href="mailto:rushabkalme@gmail.com"><b>Email</b></a>
 </p>
 
-<br/>
+I've shipped a WebRTC SDK and a voice-agent platform during two internships at [Genexa Solutions](https://genexasolutions.in/), and I work on industry projects with ISGEC Heavy Engineering and Bekaert. **I'm open to software engineering internships for 2027.**
 
-## Currently
-
-- **PaySentinel and OS-Devin** — measuring multi-agent systems against controls, not just building them.
-- **ISGEC Drawing Overlay** — wrapping the semester-long industry engagement with [ISGEC Heavy Engineering Limited](https://www.isgec.com); CAD validation POCs across sugar, boiler, and crane divisions.
-- Open to full-time roles starting 2026 (backend / distributed systems / applied AI).
+| Cummins Scholar | 1 patent granted | 1 IEEE paper | 1st place | Codeforces Expert |
+|:---:|:---:|:---:|:---:|:---:|
+| Merit scholarship, 2025 | South Africa, 2026 | [I2ITCON 2026](https://ieeexplore.ieee.org/document/11747923) | AIXPLORE 2K26 | Rated 1619 |
 
 ## Selected work
 
-|   | Project | What it is |
-|---|---|---|
-| 🏗️ | **[ISGEC Drawing Overlay](https://github.com/JustRK-07/overlap-)** | Lines up structural and mechanical CAD drawings by their grid and reports mismatches in millimetres · Python, FastAPI, ezdxf · industry-guided academic project with ISGEC Heavy Engineering |
-| 🏦 | **[IntelliCredit](https://github.com/JustRK-07/IntelliCredit-Multi-Agent-Credit-Appraisal-via-Account-Aggregator-GSTR-Reconciliation-Counterfactual)** | Seven-agent LangGraph pipeline · GSTR-2A/3B reconciliation · circular-payment detection · counterfactuals verified by re-running the pipeline · every figure traced to its input |
-| 🔬 | **[OS-Devin Eval Harness](https://github.com/JustRK-07/os-devin-multi-agent-system)** | Six-agent coding system and a benchmark for it: 18 tasks × 5 configurations, held-out tests in a Docker sandbox, 450 control runs all scored correctly |
-| 📈 | **[Foretell Vista](https://github.com/JustRK-07/Multi-Stakeholder-Demand-Forecasting-and-Inventory-Optimization-with-Causal-Inference-GNNs)** | Demand forecasting on 5.4M real Walmart sales records · PyTorch and LightGBM · 12 replenishment agents · federated training |
-| 🎯 | **[PaySentinel](https://github.com/JustRK-07/paysentinel)** | Fraud red-team lab: one agent evolves attacks, the detector retrains on what got through · cuts an adaptive attacker's gain from 0.78 to 0.57 on simulated data, against 0.75 for a control with equal data |
-| 🚆 | **[Rail Yard Slot & Conflict Manager](https://github.com/JustRK-07/Rail-Yard-Slot-and-Conflict-Manager)** | Java 21 / Spring Boot 4.0 / Angular 21 / PostgreSQL 17 · partial GiST-exclusion constraint for conflict-free reservations · 3-job GitHub Actions CI |
-| 🛡️ | **[AfterMath — SRE Agent](https://github.com/JustRK-07/solver-squad-AfterMath)** | DARC loop with Hindsight memory · refuses fixes that have backfired · decays weak fixes · Bank of India CyberShield 2026 entry |
-| 📜 | **[SAR-AI — AML Compliance](https://github.com/JustRK-07/SAR-AI-Multi-Agent-Compliance-Automation-with-Sentence-Level-Audit-Provenance)** | Five-agent SAR narrative generator · sentence-level audit trail · React Flow transaction graph |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JustRK-07/bekaert-agv-industry"><img src="assets/bekaert-agv.png" alt="AGV dashboard with wheel speeds, motor power and encoder counts" width="100%" /></a>
+      <h3>Bekaert AGV</h3>
+      <p>A 90 kg rover that follows a tape line, built by a student team with Bekaert. I worked on its core design, wheel-speed control and operator dashboard.</p>
+      <p><sub>Python · STM32 · Jetson · OpenCV</sub></p>
+      <p><a href="https://github.com/JustRK-07/bekaert-agv-industry">Code</a> · <a href="https://www.rushabhkalme.me/projects/10-bekaert-agv/">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JustRK-07/overlap-"><img src="assets/drawing-overlay.png" alt="Structural and mechanical sample drawings lined up on one grid, with a mismatch marked" width="100%" /></a>
+      <h3>ISGEC Drawing Overlay</h3>
+      <p>Lines up structural and mechanical CAD drawings by their grid and reports mismatches in millimetres. An industry-guided project with ISGEC.</p>
+      <p><sub>Python · FastAPI · ezdxf</sub></p>
+      <p><a href="https://github.com/JustRK-07/overlap-">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JustRK-07/IntelliCredit-Multi-Agent-Credit-Appraisal-via-Account-Aggregator-GSTR-Reconciliation-Counterfactual"><img src="assets/intellicredit.png" alt="Credit appraisal of a fictional company, scored 62.6 with the reasons listed" width="100%" /></a>
+      <h3>IntelliCredit</h3>
+      <p>Seven agents check a loan file against itself, score it and write the credit memo. Every figure traces back to its input.</p>
+      <p><sub>LangGraph · Python · React</sub></p>
+      <p><a href="https://github.com/JustRK-07/IntelliCredit-Multi-Agent-Credit-Appraisal-via-Account-Aggregator-GSTR-Reconciliation-Counterfactual">Code</a> · <a href="https://www.rushabhkalme.me/projects/02-intellicredit/">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JustRK-07/os-devin-multi-agent-system"><img src="assets/os-devin.png" alt="Terminal output: 360 of 360 control runs scored as required" width="100%" /></a>
+      <h3>OS-Devin Eval Harness</h3>
+      <p>A benchmark for AI coding agents that was tested before it was trusted: 18 tasks, five configurations and hidden tests.</p>
+      <p><sub>Python · Docker · LangGraph</sub></p>
+      <p><a href="https://github.com/JustRK-07/os-devin-multi-agent-system">Code</a> · <a href="https://www.rushabhkalme.me/projects/03-os-devin-eval-harness/">Case study</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JustRK-07/Multi-Stakeholder-Demand-Forecasting-and-Inventory-Optimization-with-Causal-Inference-GNNs"><img src="assets/foretell.png" alt="Forecasts plotted against actual sales for one product in one store" width="100%" /></a>
+      <h3>Foretell</h3>
+      <p>Demand forecasts and restocking agents, tested on 5.45 million real Walmart sales records.</p>
+      <p><sub>PyTorch · LightGBM · Python</sub></p>
+      <p><a href="https://github.com/JustRK-07/Multi-Stakeholder-Demand-Forecasting-and-Inventory-Optimization-with-Causal-Inference-GNNs">Code</a> · <a href="https://www.rushabhkalme.me/projects/04-foretell-vista/">Case study</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JustRK-07/Rail-Yard-Slot-and-Conflict-Manager"><img src="assets/rail-yard.png" alt="PostgreSQL refusing an overlapping track booking" width="100%" /></a>
+      <h3>Rail Yard Slot &amp; Conflict Manager</h3>
+      <p>Train bookings that the database itself refuses to double-book, even when two arrive at once.</p>
+      <p><sub>Java 21 · Spring Boot · Angular · PostgreSQL</sub></p>
+      <p><a href="https://github.com/JustRK-07/Rail-Yard-Slot-and-Conflict-Manager">Code</a> · <a href="https://www.rushabhkalme.me/projects/05-rail-yard-slot-and-conflict-manager/">Case study</a></p>
+    </td>
+  </tr>
+</table>
 
-## Stack
+**More projects**
 
-Python · TypeScript · Java · C++ · SQL · LangGraph · LangChain · FastAPI · PostgreSQL · Redis · WebRTC · LiveKit · React · Next.js · Astro · Tailwind · PyTorch · TFLite · GCP · Docker · Kubernetes
+- **[PaySentinel](https://github.com/JustRK-07/paysentinel)**: a fraud red-team lab where one agent evolves attacks and the detector retrains on what got through. All data is simulated.
+- **[Innovelty AI](https://github.com/JustRK-07/InNovelty-AI)**: scores how new an invention is against patents and papers. [Published at IEEE I2ITCON 2026](https://ieeexplore.ieee.org/document/11747923).
+- **[AfterMath](https://github.com/JustRK-07/solver-squad-AfterMath)**: an on-call agent that remembers which fixes worked, and warns against those that backfired.
+- **[SAR-AI](https://github.com/JustRK-07/SAR-AI-Multi-Agent-Compliance-Automation-with-Sentence-Level-Audit-Provenance)**: anti-money-laundering reports with evidence behind every sentence.
 
-## Reach out
+## What I work with
 
-- 📬 [rushabkalme@gmail.com](mailto:rushabkalme@gmail.com)
-- 💼 [linkedin.com/in/rushabh-kalme](https://www.linkedin.com/in/rushabh-kalme)
-- 🧮 [codeforces.com/profile/JustRK-07](https://codeforces.com/profile/JustRK-07) — Expert · 1619 · top 10% globally
-- 🌐 **[rushabh-kalme.vercel.app](https://rushabh-kalme.vercel.app)** — the full editorial portfolio
-
----
-
-<sub>The cream/orange editorial portfolio lives in [`JustRK-07/portfolio`](https://github.com/JustRK-07/portfolio) — Astro 5 + MDX + Tailwind 3.4. Card covers generated via the mmx-cli image skill.</sub>
+| | |
+|---|---|
+| **Backend** | Python, FastAPI, Java, Spring Boot, Node.js, PostgreSQL, Redis, Kafka |
+| **AI agents** | LangGraph, LangChain, DSPy, MCP, evaluation harnesses |
+| **Real time** | WebRTC, LiveKit, mediasoup, WebSockets |
+| **Edge and robotics** | STM32, Arduino, Jetson Orin Nano, TFLite, ONNX Runtime |
