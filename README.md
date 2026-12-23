@@ -66,9 +66,9 @@ I work on backend systems and AI/ML. I've shipped a WebRTC SDK and a voice-agent
       <p><a href="https://github.com/JustRK-07/Multi-Stakeholder-Demand-Forecasting-and-Inventory-Optimization-with-Causal-Inference-GNNs">Code</a> · <a href="https://www.rushabhkalme.me/projects/04-foretell-vista/">Case study</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JustRK-07/Rail-Yard-Slot-and-Conflict-Manager"><img src="assets/rail-yard.png" alt="PostgreSQL refusing an overlapping track booking" width="100%" /></a>
+      <a href="https://github.com/JustRK-07/Rail-Yard-Slot-and-Conflict-Manager"><img src="assets/rail-yard.png" alt="One day of train bookings on six yard tracks" width="100%" /></a>
       <h3>Rail Yard Slot &amp; Conflict Manager</h3>
-      <p>Train bookings that the database itself refuses to double-book, even when two arrive at once.</p>
+      <p>Suggests the best free track for a train and explains the rest. The database refuses double bookings, even when two arrive at once.</p>
       <p><sub>Java 21 · Spring Boot · Angular · PostgreSQL</sub></p>
       <p><a href="https://github.com/JustRK-07/Rail-Yard-Slot-and-Conflict-Manager">Code</a> · <a href="https://www.rushabhkalme.me/projects/05-rail-yard-slot-and-conflict-manager/">Case study</a></p>
     </td>
